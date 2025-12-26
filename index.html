@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Illustrated Hangman</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Wort raten</h1>
+      <div class="status">
+        <span id="failsText">Fehler: 0</span>
+        <button id="newBtn" class="btn">Neu</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <img id="stageImg" class="stage" src="assets/stage0.png" alt="Spielillustration" />
+    </section>
+
+    <section class="card word">
+      <div id="wordDisplay" class="wordDisplay" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <div id="keyboard" class="keyboard" aria-label="Buchstaben-Tastatur"></div>
+    </section>
+
+    <section class="card msg">
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
